@@ -1,0 +1,113 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+}
+
+/* Header Background */
+header {
+    height: 260px;
+    background: url('https://i.ibb.co/9Vsx7SV/tari-kecak.jpg') center/cover no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    text-shadow: 2px 2px 5px black;
+}
+
+header h1 { font-size: 36px; margin: 0; }
+header p { font-size: 18px; }
+
+/* Welcome Box */
+.welcome {
+    text-align: center;
+    padding: 20px;
+    background: white;
+    margin-top: -30px;
+    width: 90%;
+    max-width: 700px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Search bar */
+.search-box {
+    text-align: center;
+    margin: 20px 0;
+}
+.search-box input {
+    width: 60%;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #aaa;
+    font-size: 16px;
+}
+
+/* Dropdown menu */
+.dropdown {
+    text-align: center;
+    margin-bottom: 20px;
+}
+.dropdown select {
+    padding: 12px;
+    width: 60%;
+    border-radius: 10px;
+    border: 1px solid #666;
+    font-size: 16px;
+}
+
+/* Grid Budaya */
+.culture-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Card */
+.card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    cursor: pointer;
+    transition: transform .2s;
+}
+.card:hover { transform: scale(1.05); }
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+.card h3 { margin: 10px; }
+.card p { margin: 10px; color: #444; }
+
+/* Detail Modal */
+.modal-bg {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.7);
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+.modal {
+    background: white;
+    width: 90%; max-width: 600px;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 10px black;
+}
+.modal img { width: 100%; border-radius: 10px; }
+.modal button {
+    margin-top: 15px;
+    padding: 10px;
+    background: red;
+    color: white;
+    border: none;
+    border-radius: 8px;
+}
